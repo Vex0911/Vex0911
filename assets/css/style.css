@@ -80,3 +80,40 @@ h1 span { background: linear-gradient(100deg, var(--purple), var(--blue)); -webk
 
 .game-meta { margin-top: 13px; color: #8f8ca9; font-size: .82rem; }
 .game-grid .feature-card { min-height: 285px; }
+
+/* About Me - Interests */
+.interests-section {
+  margin-top: 38px;
+  padding-bottom: 30px;
+}
+
+.interests-heading {
+  margin-bottom: 24px;
+}
+
+.interests-heading h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  letter-spacing: -.03em;
+}
+
+.interests-heading p {
+  margin: 10px 0 0;
+  color: var(--muted);
+}
+
+.interests-section .card-grid {
+  margin-top: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.interests-section .feature-card {
+  min-width: 0;
+  min-height: 220px;
+}
+
+@media (max-width: 700px) {
+  .interests-section .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
