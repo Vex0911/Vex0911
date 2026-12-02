@@ -1,16 +1,18 @@
-## Hi there 👋
+# Vex0911 GitHub Pages site
 
-<!--
-**Vex0911/Vex0911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A starter personal website using a shared purple-and-blue theme.
 
-Here are some ideas to get you started:
+## Pages
+- `/MainPage/` — Home
+- `/MainPage/AboutMe/` — About Me
+- `/MainPage/Games/` — Games
+- `/MainPage/Apps/` — Coming soon
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Publish with GitHub Pages
+1. Create a repository named `Vex0911.github.io`.
+2. Upload the contents of this folder to the repository root (not the folder itself).
+3. In the repository, open **Settings → Pages**.
+4. Set the publishing source to your `main` branch and `/ (root)`.
+5. Visit `https://vex0911.github.io/MainPage/`.
+
+The root `index.html` redirects visitors to `/MainPage/`.
